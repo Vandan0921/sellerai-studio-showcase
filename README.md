@@ -71,20 +71,22 @@ High-level folder layout (folder names only; private source files are not includ
 - `ui/` — CustomTkinter pages, collapsible sidebar navigation, image editing workspaces, calculator screens, and settings view.
 - `logs/` — Runtime log directory (excluded from version control).
 - `docs/` — Showcase architecture documentation.
-- `screenshots/` — Showcase screenshots folder (see screenshot checklist inside).
 
-## Screenshots
+## Application Views
 
-Screenshots are stored in `screenshots/`. See [screenshots/SCREENSHOTS_NEEDED.md](screenshots/SCREENSHOTS_NEEDED.md) for capture guidelines.
+A quick overview of the 9 desktop views pre-loaded in the CustomTkinter shell:
 
-- `screenshots/01-dashboard.png` — Dashboard overview with stats cards, model status, and recent projects
-- `screenshots/02-ai-image-generator.png` — AI Product Studio settings and progress thread
-- `screenshots/03-before-after-product.png` — Side-by-side comparison of an original test product photo and generated studio output
-- `screenshots/04-badge-editor.png` — Badge, frame, and watermark editor with drag-and-drop placement
-- `screenshots/05-background-replacer.png` — Background remover and solid-color replacement preview
-- `screenshots/06-batch-resizer.png` — Batch resize and target KB compression screen
-- `screenshots/07-profit-calculator.png` — Profit and margin breakdown with platform comparison
-- `screenshots/08-shipping-calculator.png` — Shipping cost analysis and courier rate comparison chart
+| View | Purpose | Key Highlights |
+| --- | --- | --- |
+| **Dashboard** | Workspace overview | Project counts, local AI model readiness status, and recent projects list |
+| **AI Product Studio** | Local photo generation | Single-image input, 6 style presets, 1–50 batch slider, progress thread, elapsed timer, and cancel support |
+| **Background Replacer** | Cutout and color swap | Threaded `rembg` removal, preset tones (White, Cream, Pastel Blue, Pastel Pink) or custom color, transparent PNG or composited save |
+| **Badge, Frame & Watermark Editor** | Listing visuals | 4 border styles, auto-calculated discount badges, 4 badge shapes with drag-and-drop placement, and 9-anchor text watermarks |
+| **Batch Resizer** | Bulk optimization | Multi-image Lanczos resizing and iterative JPEG quality reduction (95 to 10 in steps of 5) for target KB limits |
+| **Shipping Calculator** | Courier comparison | Volumetric weight (`L × W × H / 5000`), Prepaid/COD modes, and ranked bar chart for Delhivery, BlueDart, Shiprocket, and DTDC |
+| **Profit Calculator** | Margin analysis | Marketplace commissions, fixed fees, GST handling (5%, 12%, 18%, 28%), cost breakdown bar, and cross-platform comparison |
+| **Project Gallery** | Output browsing | 4-column gallery view for inspecting saved outputs and opening folders in Windows Explorer |
+| **Settings** | Local configuration | Theme (Dark, Light, System), default batch size, local model status/initialization, and SQLite-backed output paths |
 
 ## My Role
 
